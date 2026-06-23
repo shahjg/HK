@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bridal Gown — Anifa · HK Collection</title>
+<meta name="description" content="A made-to-order satin bridal gown with a lace-bordered train, cut and sewn to your measurements by Anifa at HK Collection, Edmonton.">
+<link rel="icon" type="image/png" href="images/favicon.png"><link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;800;900&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#161310;--paper:#F7F5F1;--paper-2:#EEEBE4;--rose:#B85C77;--pink:#E27FA6;--stone:#8a847c;--line:rgba(20,16,12,.12)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  img{display:block;max-width:100%}
+  body{font-family:'Archivo',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  /* header */
+  nav{position:fixed;inset:0 0 auto 0;z-index:100;text-align:center;padding:13px 20px 11px;background:rgba(251,245,241,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,92,119,.16);transition:.4s}
+  nav.scrolled{background:rgba(251,245,241,.99);box-shadow:0 8px 26px -18px rgba(124,52,80,.45);padding-top:9px;padding-bottom:9px}
+  .logo img{height:clamp(52px,6.5vw,70px);width:auto;margin:0 auto;transition:height .4s}
+  nav.scrolled .logo img{height:44px}
+  .menu{display:flex;justify-content:center;flex-wrap:wrap;gap:7px clamp(16px,2.6vw,30px);margin-top:9px}
+  .menu a{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:#5e4750;position:relative;padding:4px 0;transition:color .25s}
+  .menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--rose);transition:.35s}
+  .menu a:hover{color:var(--rose)}.menu a:hover::after{width:100%}
+  .nav-toggle{display:none;position:absolute;right:18px;top:50%;transform:translateY(-50%);background:none;border:none;color:#5e4750;font-family:'Archivo';font-weight:500;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+  /* product */
+  .pdp{max-width:1180px;margin:0 auto;padding:140px clamp(20px,5vw,64px) 30px;display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(26px,4.5vw,60px);align-items:start}
+  .main{position:relative;overflow:hidden;background:var(--paper-2)}
+  .main img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .25s}
+  .thumbs{display:flex;gap:10px;margin-top:12px}
+  .thumbs img{width:84px;height:104px;object-fit:cover;cursor:pointer;opacity:.55;border:1px solid var(--line);transition:opacity .25s}
+  .thumbs img:hover,.thumbs img.active{opacity:1}
+  .crumb{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--stone);margin-bottom:16px}
+  .crumb a:hover{color:var(--rose)}
+  .info h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.02;letter-spacing:.01em}
+  .madeto{font-family:'Pinyon Script',cursive;color:var(--rose);font-size:1.9rem;line-height:1;margin:6px 0 18px}
+  .lede{color:#4b463f;max-width:46ch;margin-bottom:26px}
+  .price{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+  .price .p{font-family:'Fraunces',serif;font-size:1.5rem}
+  .price .n{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone)}
+  .specs{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-bottom:30px}
+  .specs div{border-top:1px solid var(--line);padding-top:10px}
+  .specs dt{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-bottom:3px}
+  .specs dd{font-size:.95rem}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;padding:15px 28px;border:1px solid var(--rose);transition:.3s;cursor:pointer}
+  .btn.fill{background:var(--rose);color:#fff}.btn.fill:hover{background:#9d4862}
+  .btn.line{color:var(--rose)}.btn.line:hover{background:var(--rose);color:#fff}
+  .note{font-size:.8rem;color:var(--stone);margin-top:16px}
+  /* details band */
+  .band{background:var(--paper-2);margin-top:30px}
+  .band .in{max-width:1180px;margin:0 auto;padding:clamp(48px,8vh,96px) clamp(20px,5vw,64px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,5vw,60px);align-items:center}
+  .band img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .band h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.7rem,3.2vw,2.6rem);margin-bottom:14px}
+  .band p{color:#4b463f;max-width:48ch;margin-bottom:12px}
+  /* how */
+  .how{max-width:1180px;margin:0 auto;padding:clamp(48px,8vh,90px) clamp(20px,5vw,64px)}
+  .how .eyebrow{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);text-align:center;margin-bottom:10px}
+  .how h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.8rem,3.4vw,2.8rem);text-align:center;margin-bottom:42px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px)}
+  .steps .s{text-align:center}
+  .steps .num{font-family:'Fraunces',serif;font-size:2.2rem;color:var(--pink);line-height:1}
+  .steps h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:12px 0 8px}
+  .steps p{font-size:.92rem;color:#4b463f}
+  .back{text-align:center;padding:0 20px 70px}
+  .back a{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);border-bottom:1px solid var(--rose);padding-bottom:3px}
+  /* footer */
+  footer{background:var(--ink);color:#cdbfc4}
+  .foot{max-width:1180px;margin:0 auto;padding:40px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+  .foot .fm img{height:44px;width:auto}
+  .foot .fl{display:flex;gap:22px;flex-wrap:wrap;font-size:.78rem}
+  .foot .fl a:hover{color:#fff}
+  .foot .fc{font-size:.72rem;color:#8d7c82}
+  @media(max-width:820px){.pdp{grid-template-columns:1fr;gap:24px}.band .in{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:30px;max-width:360px;margin:0 auto}}
+  @media(max-width:640px){
+    .nav-toggle{display:block}.menu{display:none}
+    nav.open .menu{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;margin:0;background:rgba(251,245,241,.99);padding:6px clamp(20px,6vw,40px) 16px;box-shadow:0 18px 30px -18px rgba(124,52,80,.5)}
+    nav.open .menu a{padding:14px 2px;border-top:1px solid rgba(184,92,119,.16);font-size:.8rem}
+    nav.open .menu a:first-child{border-top:none}
+    .specs{grid-template-columns:1fr}
+  }
+</style></head>
+<body>
+
+<nav id="nav">
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">Menu</button>
+  <a href="index.html#top" class="logo" aria-label="HK Collection — home"><img src="images/logo.webp" alt="HK Collection"></a>
+  <div class="menu" id="menu">
+    <a href="index.html#top">Home</a><a href="index.html#work">Gallery</a><a href="index.html#process">Custom Order</a><a href="index.html#atelier">Atelier</a><a href="index.html#about">About</a><a href="index.html#inquire">Contact</a>
+  </div>
+</nav>
+
+<section class="pdp">
+  <div class="gal">
+    <div class="main"><img id="mainimg" src="images/p-front.webp" alt="White satin bridal gown with a lace-bordered train"></div>
+    <div class="thumbs">
+      <img class="active" src="images/p-front.webp" alt="Front view">
+      <img loading="lazy" src="images/lace-train.webp" alt="Side view showing the train">
+      <img loading="lazy" src="images/p-mood.webp" alt="Evening light">
+    </div>
+  </div>
+  <div class="info">
+    <div class="crumb"><a href="index.html#work">Gallery</a> / The Bridal Gown</div>
+    <h1>The Bridal Gown</h1>
+    <div class="madeto">made to order</div>
+    <p class="lede">A column of fluid satin under a sweeping open cape, finished with a beaded lace border that trails into a soft train. Cut and sewn entirely to your measurements — modest coverage, full drama.</p>
+    <div class="price"><span class="p">Price on request</span><span class="n">priced per commission</span></div>
+    <div class="specs">
+      <div><dt>Silhouette</dt><dd>Column with open cape</dd></div>
+      <div><dt>Fabric</dt><dd>Heavy bridal satin</dd></div>
+      <div><dt>Finish</dt><dd>Beaded floral lace border</dd></div>
+      <div><dt>Train</dt><dd>Soft sweep, lace-edged</dd></div>
+      <div><dt>Lining</dt><dd>Full, opaque</dd></div>
+      <div><dt>Made in</dt><dd>Edmonton, AB</dd></div>
+    </div>
+    <div class="cta">
+      <a class="btn fill" href="index.html#inquire">Request this design</a>
+      <a class="btn line" href="index.html#inquire">Book a consultation</a>
+    </div>
+    <p class="note">Every commission begins with a conversation. Colour, neckline, sleeve length, train and coverage are all yours to shape.</p>
+  </div>
+</section>
+
+<div class="band">
+  <div class="in">
+    <img loading="lazy" src="images/p-lace.webp" alt="Close detail of the beaded lace border on the train">
+    <div>
+      <h2>In the details</h2>
+      <p>The hem is bordered in a beaded floral lace, hand-positioned so the pattern falls evenly around the train.</p>
+      <p>Seams are finished clean inside and out, and the satin is fully lined so the gown holds its shape and keeps its modesty in any light.</p>
+    </div>
+  </div>
+</div>
+
+<section class="how">
+  <div class="eyebrow">How ordering works</div>
+  <h2>From idea to gown</h2>
+  <div class="steps">
+    <div class="s"><div class="num">1</div><h3>Enquire</h3><p>Send your inspiration, date and budget. We talk through what you have in mind.</p></div>
+    <div class="s"><div class="num">2</div><h3>Design &amp; measure</h3><p>We settle on fabric and silhouette, take measurements and confirm a quote and timeline.</p></div>
+    <div class="s"><div class="num">3</div><h3>Created for you</h3><p>Your gown is cut, sewn and fitted by hand, finished and ready for your day.</p></div>
+  </div>
+</section>
+
+<div class="back"><a href="index.html#work">← Back to the gallery</a></div>
+
+<footer><div class="foot"><span class="fm"><img src="images/logo.webp" alt="HK Collection"></span><div class="fl"><a href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener">@hkcollection.s</a><a href="https://instagram.com/anifa_67" target="_blank" rel="noopener">@anifa_67</a><span>Edmonton, AB</span></div><span class="fc">© <span id="yr"></span> ANIFA · HK Collection</span></div></footer>
+
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const nav=document.getElementById('nav');const s=()=>nav.classList.toggle('scrolled',scrollY>24);s();addEventListener('scroll',s,{passive:true});
+  const t=document.getElementById('navToggle'),menu=document.getElementById('menu');
+  const setMenu=o=>{nav.classList.toggle('open',o);t.textContent=o?'Close':'Menu';};
+  t.onclick=()=>setMenu(!nav.classList.contains('open'));
+  menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
+  const mi=document.getElementById('mainimg'),th=document.querySelectorAll('.thumbs img');
+  th.forEach(i=>i.onclick=()=>{mi.style.opacity=0;setTimeout(()=>{mi.src=i.src;mi.style.opacity=1;},150);th.forEach(x=>x.classList.remove('active'));i.classList.add('active');});
+</script>
+</body></html>

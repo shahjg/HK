@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ANIFA — HK Collection · Bespoke, Edmonton</title>
+<meta name="description" content="ANIFA · HK Collection. Bespoke gowns, bridal and tailored pieces. Made with intention — no mass production. Edmonton." />
+<link rel="icon" type="image/png" href="images/favicon.png"><link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;800;900&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#161310;--paper:#F7F5F1;--paper-2:#EEEBE4;--rose:#B85C77;--pink:#E27FA6;--stone:#8a847c;--line:rgba(22,19,16,.16);--maxw:1320px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:'Archivo',sans-serif;font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+  .eyebrow{font-size:.66rem;letter-spacing:.34em;text-transform:uppercase;font-weight:500;color:var(--rose)}
+
+  nav{position:fixed;inset:0 0 auto 0;z-index:100;text-align:center;padding:13px 20px 11px;background:rgba(251,245,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,92,119,.16);transition:.4s}
+  nav.scrolled{background:rgba(251,245,241,.98);box-shadow:0 8px 26px -18px rgba(124,52,80,.45);padding-top:9px;padding-bottom:9px}
+  .logo img{height:clamp(56px,7vw,76px);width:auto;margin:0 auto;transition:height .4s}
+  nav.scrolled .logo img{height:46px}
+  .menu{display:flex;justify-content:center;flex-wrap:wrap;gap:7px clamp(16px,2.6vw,30px);margin-top:9px;transition:margin .4s}
+  nav.scrolled .menu{margin-top:7px}
+  .menu a{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:#5e4750;position:relative;padding:4px 0;transition:color .25s}
+  .menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--rose);transition:.35s}
+  .menu a:hover{color:var(--rose)}
+  .menu a:hover::after{width:100%}
+  .nav-toggle{display:none;position:absolute;right:18px;top:50%;transform:translateY(-50%);background:none;border:none;color:#5e4750;font-family:'Archivo';font-weight:500;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+
+  /* FULL-BLEED BANNER WITH IMAGE */
+  .banner{height:100svh;min-height:600px;position:relative;overflow:hidden;display:flex;align-items:flex-end}
+  .banner .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;animation:kenburns 20s ease-out forwards}
+  .banner .ov{position:absolute;inset:0;background:
+    radial-gradient(120% 100% at 50% 42%,transparent 50%,rgba(0,0,0,.4) 100%),
+    linear-gradient(180deg,rgba(18,14,12,.34) 0%,rgba(18,14,12,.10) 26%,rgba(18,14,12,.30) 58%,rgba(18,14,12,.82) 100%)}
+  .banner .grain{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.42;mix-blend-mode:overlay;
+    background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%25" height="100%25" filter="url(%23n)"/></svg>')}
+  .banner .vtag{position:absolute;right:clamp(12px,2.5vw,28px);top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:2;color:rgba(255,255,255,.72);font-size:.6rem;letter-spacing:.36em;text-transform:uppercase;font-weight:500}
+  .banner .inner{position:relative;z-index:2;width:100%;padding:0 clamp(22px,6vw,72px) clamp(40px,7vh,84px)}
+  .banner .pre{color:rgba(255,255,255,.88);font-size:.7rem;letter-spacing:.36em;text-transform:uppercase;margin-bottom:16px}
+  .banner h1{color:#fff;font-family:'Fraunces',serif;font-weight:500;font-size:clamp(3.6rem,18vw,15rem);letter-spacing:.01em;line-height:.86;text-shadow:0 6px 44px rgba(0,0,0,.5)}
+  .banner .sub{color:#fff;font-family:'Pinyon Script',cursive;font-size:clamp(1.7rem,4.4vw,3rem);letter-spacing:.01em;margin-top:8px;text-shadow:0 3px 24px rgba(0,0,0,.55)}
+  .scrollcue{position:absolute;bottom:22px;right:clamp(22px,6vw,72px);z-index:2;color:rgba(255,255,255,.72);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase}
+  .rise{opacity:0;transform:translateY(30px);animation:rise 1.05s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @keyframes kenburns{from{transform:scale(1.09)}to{transform:scale(1)}}
+
+  section{padding:clamp(72px,12vh,150px) 0;scroll-margin-top:130px}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(34px,6vh,68px);border-bottom:1px solid var(--line);padding-bottom:22px}
+  .sec-head h2{font-weight:600;font-size:clamp(1.7rem,4.5vw,3rem);letter-spacing:-.01em;line-height:1}
+  .sec-head .idx{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--stone)}
+
+  .work{background:var(--paper-2)}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,26px)}
+  .item figure{overflow:hidden;position:relative}
+  .item .ph{position:relative;transition:transform .8s cubic-bezier(.2,.8,.2,1);display:flex;align-items:flex-end}
+  .item figure:hover .ph{transform:scale(1.04)}
+  .ph .corner{position:absolute;top:12px;left:12px;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 8px}
+  .ph .lab{position:relative;padding:16px;font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+  .fb{aspect-ratio:3/3.5;background:linear-gradient(155deg,#e7e3da,#d8cfc4 60%,#cbb9b3)}
+  .fc{aspect-ratio:3/4.2;background:linear-gradient(160deg,#ece6d8,#ddd0b9 60%,#cbb89a)}
+  .fd{aspect-ratio:3/3.5;background:radial-gradient(110% 90% at 60% 14%,#efe9e0,#e2d6cf 60%,#d7c2c6)}
+  .fe{aspect-ratio:3/4.2;background:radial-gradient(120% 90% at 40% 12%,#d98aa3,#a23457 70%)}
+  .corner{color:rgba(40,34,30,.7);border:1px solid rgba(40,34,30,.3)} .lab{color:rgba(40,34,30,.78)}
+  .fe .corner,.fe .lab{color:rgba(255,255,255,.86)} .fe .corner{border-color:rgba(255,255,255,.4)}
+  .cap{margin-top:13px;display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:11px}
+  .cap .n{font-weight:600;font-size:1rem} .cap .m{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);text-align:right}
+  .item img.ph{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+  .s7{grid-column:span 7}.s5{grid-column:span 5}
+
+  /* ATELIER */
+  .atelier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px)}
+  .atelier-grid figure{overflow:hidden;position:relative}
+  .atelier-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+  .atelier-grid figure:hover img{transform:scale(1.04)}
+  .atelier-grid figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(18,14,12,.6));color:#fff;font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+
+  .offer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  .offer{padding:34px 26px 34px 0;border-right:1px solid var(--line)}
+  .offer:last-child{border-right:none}
+  .offer .om{font-size:.66rem;letter-spacing:.24em;color:var(--rose);font-weight:600}
+  .offer h3{font-weight:600;font-size:1.15rem;margin:28px 0 10px}
+  .offer p{font-size:.84rem;color:var(--stone)}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,4vw,56px)}
+  .step{border-top:2px solid var(--ink);padding-top:20px}
+  .step .sn{font-weight:800;font-size:1.5rem;letter-spacing:.1em}
+  .step h3{font-weight:600;font-size:1.15rem;margin:12px 0 8px}
+  .step p{font-size:.88rem;color:var(--stone)}
+
+  .about{background:var(--ink);color:var(--paper)}
+  .about .eyebrow{color:var(--rose)}
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,84px);align-items:center}
+  .about-photo{aspect-ratio:4/5;position:relative;overflow:hidden;background:linear-gradient(160deg,#9a3253,#5d2336)}
+  .about-photo .swap{position:absolute;top:14px;left:14px;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.45);padding:5px 10px}
+  .about-copy h2{font-weight:600;font-size:clamp(1.8rem,4.5vw,3rem);line-height:1.04;margin:14px 0 20px}
+  .about-copy p{color:rgba(247,245,241,.7);margin-bottom:14px;max-width:46ch;font-weight:300}
+
+  .notes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px)}
+  .nb .t{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:600;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px}
+  .nb ul{list-style:none}.nb li{padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem;display:flex;gap:12px}.nb li::before{content:"/";color:var(--rose);font-weight:600}
+
+  .iq-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(34px,6vw,84px)}
+  .inquire h2{font-weight:600;font-size:clamp(2rem,5.5vw,3.6rem);line-height:1;margin:14px 0 18px;letter-spacing:-.01em}
+  .inquire .lede{color:var(--stone);max-width:34ch;margin-bottom:24px}
+  .cbtns{display:flex;flex-wrap:wrap;gap:12px}
+  .cbtn{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--ink);padding:12px 18px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;transition:.3s}
+  .cbtn svg{width:16px;height:16px;flex:none}
+  .cbtn.ig:hover{background:var(--ink);color:var(--paper)}
+  .cbtn.wa{border-color:#1f9d55;color:#15823f}
+  .cbtn.wa:hover{background:#1f9d55;color:#fff}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+  .field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+  .field label{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);font-weight:500}
+  .field input,.field select,.field textarea{background:transparent;border:none;border-bottom:1px solid var(--line);color:var(--ink);font-family:'Archivo';font-weight:300;font-size:1rem;padding:9px 2px}
+  .field textarea{resize:vertical;min-height:80px}.field :focus{outline:none;border-bottom-color:var(--rose)}
+  .submit{grid-column:1/-1;justify-self:start;background:var(--ink);color:var(--paper);border:none;cursor:pointer;font-family:'Archivo';font-weight:500;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;padding:16px 40px;transition:.25s}
+  .submit:hover{background:var(--rose)}
+  .fnote{grid-column:1/-1;font-size:.7rem;color:var(--stone)}
+
+  footer{border-top:1px solid var(--line);padding:40px 0}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+  .foot .fm img{height:46px;width:auto}
+  .foot .fl{display:flex;gap:24px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase}
+  .foot .fc{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+
+  @media(max-width:880px){.s7,.s5{grid-column:span 12}.offer-grid{grid-template-columns:1fr 1fr}.offer{border-right:none;border-bottom:1px solid var(--line);padding-right:0}.steps{grid-template-columns:1fr}.atelier-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.about-photo{order:-1;max-width:420px}.notes{grid-template-columns:1fr}.iq-grid{grid-template-columns:1fr}}
+  @media(max-width:640px){
+    .banner .vtag{display:none}
+    .nav-toggle{display:block}
+    .menu{display:none}
+    nav.open .menu{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;margin:0;background:rgba(251,245,241,.99);padding:6px clamp(20px,6vw,40px) 16px;box-shadow:0 18px 30px -18px rgba(124,52,80,.5)}
+    nav.open .menu a{padding:14px 2px;border-top:1px solid rgba(184,92,119,.16);font-size:.8rem}
+    nav.open .menu a:first-child{border-top:none}
+  }
+  @media(max-width:560px){form{grid-template-columns:1fr}.atelier-grid{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.reveal{opacity:1;transform:none;transition:none}.item figure:hover .ph,.atelier-grid figure:hover img{transform:none}.rise{opacity:1;transform:none;animation:none}.banner .bg{animation:none}}
+</style>
+</head>
+<body id="top">
+<nav id="nav">
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">Menu</button>
+  <a href="#top" class="logo" aria-label="HK Collection — home"><img src="images/logo.webp" alt="HK Collection"></a>
+  <div class="menu" id="menu">
+    <a href="#top">Home</a><a href="#work">Gallery</a><a href="product.html">Pieces</a><a href="#process">Custom Order</a><a href="#atelier">Atelier</a><a href="#about">About</a><a href="#inquire">Contact</a>
+  </div>
+</nav>
+
+<header class="banner">
+  <img class="bg" src="images/hero.webp" alt="White bridal gown with lace train by Anifa">
+  <div class="ov"></div>
+  <div class="grain"></div>
+  <div class="vtag">Bespoke Atelier · Edmonton</div>
+  <div class="inner">
+    <div class="pre rise" style="--d:.15s">Bespoke Atelier · Edmonton</div>
+    <h1 class="rise" style="--d:.3s">Anifa</h1>
+    <div class="sub rise" style="--d:.55s">Stitched with love &amp; care</div>
+  </div>
+  <div class="scrollcue">Scroll ↓</div>
+</header>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Selected Work</h2><span class="idx">Commissioned pieces</span></div>
+    <div class="grid">
+      <div class="item s7 reveal"><figure><a href="product.html"><img loading="lazy" class="ph" src="images/bridal-front.webp" alt="White bridal cape gown with lace train"></a></figure><div class="cap"><span class="n">White Bridal Gown</span><span class="m">Satin · lace train<br>made-to-measure</span></div></div>
+      <div class="item s5 reveal"><figure><a href="product.html"><img loading="lazy" class="ph" src="images/champagne.webp" alt="Champagne satin gown worn under a graduation gown"></a></figure><div class="cap"><span class="n">Champagne Satin</span><span class="m">Satin<br>made-to-measure</span></div></div>
+      <div class="item s5 reveal"><figure><a href="product.html"><img loading="lazy" class="ph" src="images/detail.webp" alt="Close detail of draped blush satin bodice"></a></figure><div class="cap"><span class="n">The Details</span><span class="m">Hand-finished<br>draped satin</span></div></div>
+      <div class="item s7 reveal"><figure><a href="product.html"><img loading="lazy" class="ph" src="images/lace-train.webp" alt="Side view of the bridal gown showing the lace train"></a></figure><div class="cap"><span class="n">The Lace Train</span><span class="m">Beaded lace<br>soft sweep</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>What a Commission Includes</h2><span class="idx">Start to finish</span></div>
+    <div class="offer-grid">
+      <div class="offer reveal"><span class="om">01</span><h3>Collaborative design</h3><p>We shape silhouette, fabric and detail together.</p></div>
+      <div class="offer reveal"><span class="om">02</span><h3>Fully tailored fit</h3><p>Cut to your measurements — one of a kind.</p></div>
+      <div class="offer reveal"><span class="om">03</span><h3>Fabric sourcing</h3><p>Selected for the occasion, professionally finished.</p></div>
+      <div class="offer reveal"><span class="om">04</span><h3>Made with care</h3><p>Crafted with intention. No mass production.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="atelier">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>In the Atelier</h2><span class="idx">Behind the seams</span></div>
+    <div class="atelier-grid">
+      <figure class="reveal"><img loading="lazy" src="images/atelier-design.webp" alt="Design sketches and a digital illustration of a gown"><figcaption>Designing the piece</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="images/atelier-cut.webp" alt="Champagne satin laid out for cutting with tailoring shears"><figcaption>Choosing &amp; cutting the cloth</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="images/atelier-pattern.webp" alt="Hand-drafted paper patterns on the cutting mat"><figcaption>Drafting the pattern</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>How to Book</h2><span class="idx">Three steps</span></div>
+    <div class="steps">
+      <div class="step reveal"><div class="sn">01</div><h3>Send your inquiry</h3><p>Event, date and budget via the form or DM.</p></div>
+      <div class="step reveal"><div class="sn">02</div><h3>Discuss the vision</h3><p>Design, timeline and sizing, confirmed before we begin.</p></div>
+      <div class="step reveal"><div class="sn">03</div><h3>Reserve your slot</h3><p>Limited commissions per month — book early.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal"><span class="swap">Add image · Anifa / studio</span></div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">The Designer</span>
+      <h2>Anifa</h2>
+      <p>A one-woman atelier in Edmonton. Anifa designs, drafts and sews each piece herself — from first sketch to final stitch.</p>
+      <p>The work lives where bridal, formal and modest dressing meet: covered, considered, and cut to fit one person only.</p>
+      <p>Stitched with love &amp; care.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Before You Book</h2><span class="idx">House notes</span></div>
+    <div class="notes reveal">
+      <div class="nb"><div class="t">Design policy</div><ul><li>Custom projects booked four weeks in advance.</li><li>No rush orders or same-week deadlines.</li><li>Design, fit and sizing confirmed upfront.</li></ul></div>
+      <div class="nb"><div class="t">Booking &amp; payment</div><ul><li>Reach out with event and budget to start.</li><li>Pickup or tracked shipping.</li><li>Secure payment by e-transfer.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="inquire" id="inquire">
+  <div class="wrap iq-grid">
+    <div class="reveal"><span class="eyebrow">Start a commission</span><h2>Make something one of a kind.</h2><p class="lede">Tell me about the piece you have in mind and I'll be in touch. Prefer to message? Reach me directly:</p>
+      <div class="cbtns">
+        <a class="cbtn ig" href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram DM</a>
+        <a class="cbtn wa" href="https://wa.me/1XXXXXXXXXX" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zM8.5 7.3c-.2 0-.5.1-.7.3-.3.3-1 .9-1 2.2s1 2.6 1.1 2.7c.1.2 1.9 3 4.7 4.1 2.3.9 2.7.7 3.2.7.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.6-.8c-.2-.1-.4-.1-.6.1l-.6.8c-.1.2-.3.2-.6.1-.7-.3-1.6-.7-2.3-1.6-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4z"/></svg>WhatsApp</a>
+      </div></div>
+    <form action="https://formspree.io/f/your-id-here" method="POST" class="reveal">
+      <div class="field"><label for="nm">Name</label><input id="nm" name="name" placeholder="Your name" required></div>
+      <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" placeholder="you@email.com" required></div>
+      <div class="field"><label for="oc">Occasion</label><select id="oc" name="occasion"><option>Wedding / bridal</option><option>Formal event</option><option>Graduation</option><option>Everyday / modest wear</option><option>Something else</option></select></div>
+      <div class="field"><label for="dt">Event date</label><input id="dt" name="date" placeholder="e.g. August 2026"></div>
+      <div class="field"><label for="bg">Budget range</label><input id="bg" name="budget" placeholder="e.g. $400-$700"></div>
+      <div class="field"><label for="fd">How did you find me?</label><input id="fd" name="found" placeholder="Instagram, a friend..."></div>
+      <div class="field full"><label for="vs">Your vision</label><textarea id="vs" name="vision" placeholder="Colours, silhouette, fabric, inspiration."></textarea></div>
+      <button class="submit" type="submit">Send your inquiry</button>
+      <p class="fnote">Commissions are limited each month. Reply within a few days.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap foot"><span class="fm"><img src="images/logo.webp" alt="HK Collection"></span><div class="fl"><a href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener">@hkcollection.s</a><a href="https://instagram.com/anifa_67" target="_blank" rel="noopener">@anifa_67</a><span>Edmonton, AB</span></div><span class="fc">© <span id="yr"></span> ANIFA · HK Collection</span></div></footer>
+
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const nav=document.getElementById('nav');const s=()=>nav.classList.toggle('scrolled',scrollY>24);s();addEventListener('scroll',s,{passive:true});
+  const t=document.getElementById('navToggle'),menu=document.getElementById('menu');
+  const setMenu=o=>{nav.classList.toggle('open',o);t.textContent=o?'Close':'Menu';};
+  t.onclick=()=>setMenu(!nav.classList.contains('open'));
+  menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
