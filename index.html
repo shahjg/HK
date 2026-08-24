@@ -110,9 +110,13 @@
   .cbtns{display:flex;flex-wrap:wrap;gap:12px}
   .cbtn{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--ink);padding:12px 18px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;transition:.3s}
   .cbtn svg{width:16px;height:16px;flex:none}
-  .cbtn.ig:hover{background:var(--ink);color:var(--paper)}
-  .cbtn.wa{border-color:#1f9d55;color:#15823f}
-  .cbtn.wa:hover{background:#1f9d55;color:#fff}
+  .cbtn:hover{background:var(--ink);color:var(--paper)}
+  .contact-wrap{max-width:600px;margin:0 auto;text-align:center}
+  .contact-wrap .lede{max-width:48ch;margin-left:auto;margin-right:auto}
+  .contact-wrap .cbtns{justify-content:center}
+  .contact-line{margin-top:22px;font-size:.82rem;letter-spacing:.03em;color:var(--stone)}
+  .contact-line a{color:var(--ink);border-bottom:1px solid var(--line)}
+  .contact-line a:hover{border-bottom-color:var(--rose)}
   form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
   .field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
   .field label{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);font-weight:500}
@@ -238,27 +242,19 @@
 </section>
 
 <section class="inquire" id="inquire">
-  <div class="wrap iq-grid">
-    <div class="reveal"><span class="eyebrow">Start a commission</span><h2>Make something one of a kind.</h2><p class="lede">Tell me about the piece you have in mind and I'll be in touch. Prefer to message? Reach me directly:</p>
-      <div class="cbtns">
-        <a class="cbtn ig" href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram DM</a>
-        <a class="cbtn wa" href="https://wa.me/1XXXXXXXXXX" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zM8.5 7.3c-.2 0-.5.1-.7.3-.3.3-1 .9-1 2.2s1 2.6 1.1 2.7c.1.2 1.9 3 4.7 4.1 2.3.9 2.7.7 3.2.7.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.6-.8c-.2-.1-.4-.1-.6.1l-.6.8c-.1.2-.3.2-.6.1-.7-.3-1.6-.7-2.3-1.6-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4z"/></svg>WhatsApp</a>
-      </div></div>
-    <form action="https://formspree.io/f/your-id-here" method="POST" class="reveal">
-      <div class="field"><label for="nm">Name</label><input id="nm" name="name" placeholder="Your name" required></div>
-      <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" placeholder="you@email.com" required></div>
-      <div class="field"><label for="oc">Occasion</label><select id="oc" name="occasion"><option>Wedding / bridal</option><option>Formal event</option><option>Graduation</option><option>Everyday / modest wear</option><option>Something else</option></select></div>
-      <div class="field"><label for="dt">Event date</label><input id="dt" name="date" placeholder="e.g. August 2026"></div>
-      <div class="field"><label for="bg">Budget range</label><input id="bg" name="budget" placeholder="e.g. $400-$700"></div>
-      <div class="field"><label for="fd">How did you find me?</label><input id="fd" name="found" placeholder="Instagram, a friend..."></div>
-      <div class="field full"><label for="vs">Your vision</label><textarea id="vs" name="vision" placeholder="Colours, silhouette, fabric, inspiration."></textarea></div>
-      <button class="submit" type="submit">Send your inquiry</button>
-      <p class="fnote">Commissions are limited each month. Reply within a few days.</p>
-    </form>
+  <div class="wrap contact-wrap reveal">
+    <span class="eyebrow">Start a commission</span><h2>Make something one of a kind.</h2>
+    <p class="lede">Nothing here is sold ready-made — each piece is made to order. To start a commission or ask a question, reach out any way that's easiest:</p>
+    <div class="cbtns">
+      <a class="cbtn ig" href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+      <a class="cbtn tt" href="https://www.tiktok.com/@hkcollections_1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.2 1.6 3.6 3.8 3.8v2.4c-1.3.1-2.5-.3-3.8-1v6.3c0 4-2.9 6.5-6.4 5.6-2.6-.7-3.9-3.3-3.3-5.9.5-2.1 2.4-3.6 4.6-3.5.3 0 .5 0 .8.1v2.6c-.3-.1-.6-.2-.9-.2-1.2 0-2.2 1-2.1 2.2 0 1.2 1 2.1 2.2 2.1 1.2 0 2.2-.9 2.2-2.3V3h2.1z"/></svg>TikTok</a>
+      <a class="cbtn em" href="mailto:hkcollections05@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>Email</a>
+    </div>
+    <p class="contact-line"><a href="mailto:hkcollections05@gmail.com">hkcollections05@gmail.com</a> &nbsp;·&nbsp; Edmonton, AB</p>
   </div>
 </section>
 
-<footer><div class="wrap foot"><span class="fm"><img src="images/logo.webp" alt="HK Collection"></span><div class="fl"><a href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener">@hkcollection.s</a><a href="https://instagram.com/anifa_67" target="_blank" rel="noopener">@anifa_67</a><span>Edmonton, AB</span></div><span class="fc">© <span id="yr"></span> HK Collection · Edmonton</span></div></footer>
+<footer><div class="wrap foot"><span class="fm"><img src="images/logo.webp" alt="HK Collection"></span><div class="fl"><a href="https://instagram.com/hkcollection.s" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hkcollections_1" target="_blank" rel="noopener">TikTok</a><a href="mailto:hkcollections05@gmail.com">Email</a><span>Edmonton, AB</span></div><span class="fc">© <span id="yr"></span> HK Collection · Edmonton</span></div></footer>
 
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
